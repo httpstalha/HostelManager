@@ -1,0 +1,13 @@
+number,floor,capacity,rent_per_bed,attached_bath,ac
+101,0,2,13500,yes,yes
+102,0,3,13000,yes,yes
+103,0,2,9500,yes,no
+104,0,2,12000,no,yes
+201,1,2,8000,no,no
+202,1,4,11000,no,yes
+203,1,2,9500,yes,no
+204,1,4,12500,yes,yes
+301,2,3,13000,yes,yes
+302,2,3,7500,no,no
+303,2,2,8000,no,no
+304,2,4,12500,yes,yes

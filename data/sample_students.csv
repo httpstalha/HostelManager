@@ -1,0 +1,16 @@
+student_id,name,phone,university,check_in,check_out,guardian_name,guardian_phone,cnic,sleep_time,study_hours,smoking,cleanliness,mess_opt_in,security_deposit
+STU-001,Ahmed Butt,0317-7205509,"University of the Punjab, Lahore",2026-09-01,,Danish Farooq,0340-9624806,,00:00,6,no,5,no,15000
+STU-002,Waqas Aslam,0310-2800268,"University of the Punjab, Lahore",2026-09-02,,Asad Malik,0302-9597154,,00:00,3,no,5,no,15000
+STU-003,Zain Chaudhry,0331-1820737,"NED University, Karachi",2026-09-03,,Ahmed Chaudhry,0302-5968736,,23:30,2,no,1,no,15000
+STU-004,Maryam Ahmed,0309-8674252,Quaid-i-Azam University,2026-09-04,,Shahid Siddiqui,0312-2344719,,23:30,2,no,3,yes,15000
+STU-005,Hamza Ali,0341-5982935,"Bahauddin Zakariya University, Multan",2026-09-05,,Noor Qureshi,0330-8936677,,00:00,6,no,3,yes,15000
+STU-006,Usman Malik,0344-2827722,"Government College University, Lahore",2026-09-06,,Waqas Siddiqui,0340-3458992,,22:00,2,no,1,yes,15000
+STU-007,Ali Sheikh,0308-9356921,FAST-NUCES Lahore,2026-09-07,,Iqra Siddiqui,0326-2462077,,22:00,2,no,4,yes,15000
+STU-008,Maryam Aslam,0329-7856893,Quaid-i-Azam University,2026-09-08,,Asad Qureshi,0302-3983500,,23:00,8,no,1,yes,15000
+STU-009,Fahad Iqbal,0323-4632651,University of Karachi,2026-09-09,,Asad Iqbal,0307-9412224,,22:00,2,yes,5,no,15000
+STU-010,Fatima Hussain,0345-5420669,COMSATS Islamabad,2026-09-10,,Hassan Siddiqui,0332-5180839,,22:00,2,no,1,yes,15000
+STU-011,Waqas Raza,0336-2770020,Islamia University of Bahawalpur,2026-09-11,,Hamza Aslam,0305-6244732,,23:30,6,yes,5,yes,15000
+STU-012,Abdullah Raza,0310-2522322,FAST-NUCES Lahore,2026-09-12,,Arslan Shah,0307-6698405,,23:00,4,no,2,yes,15000
+STU-013,Hira Malik,0329-8454119,FAST-NUCES Lahore,2026-09-13,,Noor Farooq,0334-9167705,,01:00,6,no,4,yes,15000
+STU-014,Maryam Ali,0319-3584710,"NED University, Karachi",2026-09-14,,Noor Khan,0301-4881725,,23:00,3,no,5,yes,15000
+STU-015,Hamza Farooq,0336-5986605,"University of the Punjab, Lahore",2026-09-15,,Shahid Siddiqui,0334-9366763,,23:00,2,no,3,yes,15000
